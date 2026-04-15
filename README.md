@@ -11,4 +11,4 @@ If the validation fails, it triggers a custom error message using a dedicated Me
 * **ABAP OO & Interfaces:** Implementation of custom interfaces (`zif_badi_phone_check`).
 * **ABAP Extensibility:** Creation and configuration of Enhancement Spots and BAdI Implementations.
 * **Message Handling:** Raising standard SAP errors via custom Message Classes (`zcl_badi_bp_msg`).
-* **Test-Driven Development (TDD):** Full coverage with ABAP Unit Tests (`cl_abap_unit_assert`) testing various valid and invalid phone number scenarios.
+* **Test-Driven Development (TDD):** Full coverage with ABAP Unit Tests (`cl_abap_unit_assert`) testing various valid and invalid phone number scenarios
